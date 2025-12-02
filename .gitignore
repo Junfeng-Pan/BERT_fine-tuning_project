@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.o
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.tox/
+.venv/
+venv/
+pip-wheel-metadata/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Project specific
+raw_model/ # 下载的原始模型，体积大不应提交
+datasets/ # 下载的数据集，体积大不应提交
+results/ # 训练结果、日志、模型文件等，不应提交
+
+# Generated files
+requirements.txt # 可以根据需要选择是否提交，此处选择不提交以保持仓库纯净
+.ipynb_checkpoints/
