@@ -1,0 +1,22 @@
+# 忽略数据和模型文件 (运行时挂载)
+datasets/
+raw_model/
+results/
+
+# 忽略 Git 文件
+.git
+.gitignore
+.gitattributes
+
+# 忽略 Python 缓存和环境
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# 忽略文档和测试
+docs/
+tests/
+README.md

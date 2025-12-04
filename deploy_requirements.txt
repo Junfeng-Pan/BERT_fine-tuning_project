@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+scikit-learn
+safetensors
+accelerate
+# 不包含 torch，因为基础镜像已提供
